@@ -1,0 +1,130 @@
+/* ===== CSS Variables ===== */
+:root {
+  --primary: #00adb5;
+  --dark: #222831;
+  --light: #f8fafc;
+  --text: #333;
+  --transition: all 0.3s ease;
+}
+
+/* Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* Body */
+body {
+  font-family: 'Poppins', sans-serif;
+  line-height: 1.6;
+  background: var(--light);
+  color: var(--text);
+  text-align: center;
+  padding: 0 1rem;
+}
+
+/* ===== Navigation ===== */
+header {
+  background: var(--dark);
+  padding: 1rem 0;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.2);
+}
+nav ul {
+  list-style: none;
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+}
+nav a {
+  color: white;
+  text-decoration: none;
+  font-weight: 600;
+  transition: var(--transition);
+}
+nav a:hover {
+  color: var(--primary);
+  transform: translateY(-2px);
+}
+
+/* ===== Intro Section ===== */
+.intro {
+  padding: 2rem;
+}
+.intro img {
+  width: 160px;
+  border-radius: 50%;
+  margin-bottom: 1rem;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+  transition: var(--transition);
+}
+.intro img:hover {
+  transform: scale(1.05);
+}
+.intro h1 {
+  font-size: 2.5rem;
+  color: var(--primary);
+}
+.intro p {
+  font-size: 1.2rem;
+  color: #555;
+}
+
+/* ===== Card Style Sections ===== */
+.card {
+  background: white;
+  margin: 2rem auto;
+  padding: 2rem;
+  max-width: 600px;
+  border-radius: 12px;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.08);
+  transition: var(--transition);
+}
+.card:hover {
+  transform: translateY(-5px);
+}
+
+/* Headings */
+h2 {
+  margin-bottom: 1rem;
+  color: var(--dark);
+}
+
+/* Buttons */
+.btn {
+  display: inline-block;
+  background: var(--primary);
+  color: white;
+  padding: 0.6rem 1.2rem;
+  border-radius: 8px;
+  text-decoration: none;
+  font-weight: 600;
+  transition: var(--transition);
+}
+.btn:hover {
+  background: #019ca3;
+  transform: scale(1.05);
+}
+
+/* ===== Footer ===== */
+footer {
+  background: var(--dark);
+  color: white;
+  padding: 1rem;
+  margin-top: 2rem;
+  font-size: 0.9rem;
+}
+
+/* ===== Responsive ===== */
+@media (max-width: 600px) {
+  nav ul {
+    flex-direction: column;
+    gap: 10px;
+  }
+  .intro h1 {
+    font-size: 2rem;
+  }
+  .card {
+    padding: 1.5rem;
+  }
+}
